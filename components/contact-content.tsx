@@ -32,8 +32,8 @@ const CONTACT_INFO = [
   {
     icon: Phone,
     label: 'Toll free',
-    href: 'tel:18775136266',
-    value: '1-877-513-6266',
+    href: 'tel:+18009436266',
+    value: '1-800-943-6266',
   },
   {
     icon: MapPin,
